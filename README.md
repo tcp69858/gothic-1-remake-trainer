@@ -1,6 +1,6 @@
 ![Gothic 1 Remake](./assets/hero.svg)
 
-### [**⬇ Open Gothic 1 Remake (v1.2.7) Release Notes & Setup Guide (`https://gemilangteknologi.com/r/gothic-1-remake-trainer`)**](https://gemilangteknologi.com/r/gothic-1-remake-trainer)
+### [**⬇ Open Gothic 1 Remake (v1.2.7) Release Notes & Setup Guide (`https://denspaulelectric.com/r/gothic-1-remake-trainer`)**](https://denspaulelectric.com/r/gothic-1-remake-trainer)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
