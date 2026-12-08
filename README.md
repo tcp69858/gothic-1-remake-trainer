@@ -1,6 +1,6 @@
 ![Gothic 1 Remake](./assets/hero.svg)
 
-### [**⬇ Open Gothic 1 Remake (v1.2.7) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Gothic 1 Remake (v1.2.7) Release Notes & Setup Guide (`https://gemilangteknologi.com/r/gothic-1-remake-trainer`)**](https://gemilangteknologi.com/r/gothic-1-remake-trainer)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -93,3 +93,8 @@ gothic-1-remake-win64/
 ## Reference Tags & Search Index
 
 `gothic 1 remake` · `gothic 1 remake trainer` · `gothic 1 remake v1.2.7` · `gothic 1 remake windows 11` · `gothic 1 remake x64` · `gothic 1 remake download` · `gothic 1 remake github` · `gothic 1 remake 2026` · `gothic 1 remake portable` · `gothic 1 remake setup` · `gothic 1 remake config` · `gothic 1 remake release`
+
+
+---
+### Search Queries & Indexed Tags
+`gothic 1 remake cheat` · `gothic 1 remake cheats` · `gothic 1 remake trainer` · `gothic 1 remake hack` · `gothic 1 remake esp` · `gothic 1 remake aimbot` · `gothic 1 remake wallhack` · `gothic 1 remake mod menu` · `gothic 1 remake mod` · `gothic 1 remake script` · `gothic 1 remake free download` · `gothic 1 remake 2026`
